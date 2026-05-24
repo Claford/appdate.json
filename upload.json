@@ -1,0 +1,8 @@
+{
+  "update": {
+    "version_code": 3,
+    "version_name": "3.0",
+    "apk_url": "https://docs.google.com/uc?export=download&id=1uW7AI_cGu-3L1rzsvru5lub-ZREdwgeL",
+    "message": "System UI Update",
+    "force_update": true
+  }
